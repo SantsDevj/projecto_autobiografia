@@ -34,33 +34,120 @@ header > nav > a:hover{
     color: var(--cor03);
     transition-duration: .7s;
 }
-/*picture*/
-img{
-    margin: auto;
-    display: block;
+
+/*SECTION E MAIN*/
+
+/* --Section 01 */
+/*-- Floats para section*/
+.sec01{
+    background-color: cyan;
+    display: flow-root;
     border-radius: 20px;
-    min-width: 450px;
-    max-width: 750px;
+}
+.imgs{
+    width: 10vw;
+    height: 10vw;
+    width: 250px;
+    background-color: black;
+    padding: 10px;
+    color: white;
+    border-radius: 10px;
+    margin-left: 1rem;
+    display: inline-block;
+    margin: 10px;
+}
+/* -- configuração global sobre floats */
+.left{
+    float: left;
+    margin-left: 1rem;
+}
+.right{
+    float: right;
+    margin-right: 1rem;
+}
+.clear{
+    clear: both;
+}
 
-}
-#main{
-}
-/*Section e main*/
-main{
+/* --Section 02 */
+/*-- Floats para section*/
 
+.tit01{
+    background-color: aqua;
+    padding: 5px;
+    column-span: all;
+    margin-top: 2rem;
+    text-align: center;
+    break-inside: avoid;
 }
-section{
 
-}
-.intro{
-    
-}
 .sec02{
-    position: relative;
+    columns: 2 250px;
+    column-rule: 3px solid black;
+    column-gap: 3rem;
+    background-image: linear-gradient(to right, cyan, aqua, white);
 }
+
+/* --Section 03 */
+/*-- Floats para section*/
+.tit02{
+    background-color: aqua;
+    padding: 5px;
+    column-span: all;
+    margin-top: 2rem;
+    text-align: center;
+    break-inside: avoid;
+}
+
+.sec03{
+    columns: 2 250px;
+    column-rule: 3px solid black;
+    column-gap: 3rem;
+}
+
+/* --Section 04 */
+/*-- Floats para section*/
+.sec04 .tit03{
+    background-color: aqua;
+    text-align: center;
+}
+
+/* DESCRIÇÕES */
 .desc1{
+    padding: 20px;
 }
-/*section h2*/
-h2{
-    background-color: var(--cor03);
+/* Implemenar break insides */
+.desc1 h3{
+    margin-top: 0;
+    break-before: column;
+}
+.desc2 h3{
+    margin-top: 0;
+    /* break-inside: avoid; */
+    break-before: column;
+}
+/* -- hover desc1*/
+.desc1 h3:hover{
+    background-color: white;
+    padding: 10px;
+    transition: .5s;
+}
+.desc1 p:hover{
+    background-color: rgb(208, 253, 255);
+    padding: 20px;
+    transition: .5s;
+}
+.desc2{
+    padding: 20px;
+}
+/* -- hover desc1*/
+.desc2 h3:hover{
+    background-color: white;
+    padding: 10px;
+    transition: .5s;
+}
+.desc2 p:hover{
+    background-color: rgb(208, 253, 255);
+    padding: 20px;
+    transition: .5s;
 }
